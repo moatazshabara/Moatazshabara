@@ -71,3 +71,4 @@ e.target.querySelectorAll('[data-c]').forEach(c=>{const to=+c.dataset.c,s=c.data
 (function k(t){const p=Math.min((t-t0)/1500,1);c.textContent=Math.round(to*(1-Math.pow(1-p,3))).toLocaleString('en')+(p===1?s:'');if(p<1)requestAnimationFrame(k)})(t0)});
 io.unobserve(e.target)}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+
