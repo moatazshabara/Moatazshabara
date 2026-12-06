@@ -252,7 +252,7 @@ b:["Perform 100% visual inspection of automotive terminals to ensure compliance 
 const CC=[[
 ["ISO 9001:2015 Internal Auditor","Summer Training & Jobs","Jul 2026","اكتب اللينك"],
 ["Food Safety System & ISO 22000 Standard","Mansoura University","Sep 2017","اكتب اللينك"],
-["Six Sigma: Black Belt","PMI","Nov 2026","اكتب اللينك"],
+["Six Sigma: Black Belt","PMI","Nov 2026","https://www.linkedin.com/learning/certificates/ba12c17418f2645a16a40a5a76bed464d32265aaec4a756e44f74338cf72dbe6"],
 ["Organization Planning and Development for the 6σ Black Belt","Kennesaw State University","Aug 2026","اكتب اللينك"],
 ["Six Sigma: Green Belt","PMI","Oct 2026","اكتب اللينك"],
 ["Basics of Lean Six Sigma: Green Belt","Alison","Jul 2026","اكتب اللينك"],
