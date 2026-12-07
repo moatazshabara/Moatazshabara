@@ -319,7 +319,7 @@ addEventListener('resize',spy);
 toTop.onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
 
 /* ---------- QR code of the page ---------- */
-const SITE_URL='اكتب اللينك'; /* رابط صفحتك بعد الرفع، مثال: https://yourname.github.io/ */
+const SITE_URL='https://eng-moatazshabara.runasp.net/'; /* رابط صفحتك بعد الرفع، مثال: https://yourname.github.io/ */
 const pageUrl=()=>/^https?:\/\//.test(SITE_URL)?SITE_URL:location.href.split('#')[0];
 function mkQR(el,size){return new QRCode(el,{text:pageUrl(),width:size,height:size,colorDark:'#0a1226',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.H})}
 if(typeof QRCode==='undefined'){qrCard.hidden=true}else{mkQR(qrBox,200)}
