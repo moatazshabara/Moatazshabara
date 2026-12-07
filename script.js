@@ -200,7 +200,7 @@ const TECH_AR=[
 ];
 
 const D={
-ar:{m0:"الرئيسية",n5:"المهارات",menu:"القائمة",cv:"تحميل السيرة الذاتية",top:"للأعلى",vf:"تحقق",skT1:"الكفاءة",skT2:"البرامج والأدوات",qrT:"امسح الكود لفتح صفحتي",qrP:"أضف هذا الكود إلى سيرتك الذاتية وكارت التعريف ليصل أي شخص إلى ملفي بمسح واحد.",qrD:"تحميل الكود PNG",qrC:"نسخ الرابط",qrOk:"تم النسخ ✓",
+ar:{m0:"الرئيسية",n5:"المهارات",menu:"القائمة",cv:"تحميل السيرة الذاتية",top:"للأعلى",vf:"تحقق",skT1:"الكفاءة",skT2:"البرامج والأدوات",qrT:"امسح الكود لفتح صفحتي",qrD:"تحميل الكود PNG",qrC:"نسخ الرابط",qrOk:"تم النسخ ✓",
 sk:{lv:[{n:"Microsoft Office",l:"محترف",v:5},{n:"اللغة الإنجليزية",l:"جيد جدًا",v:4}],tools:[["BI","Power BI"],["Ps","Adobe Photoshop"],["Id","Adobe InDesign"],["Ai","Adobe Illustrator"],["CAD","AutoCAD"]]},
 n1:"نبذة",n2:"الخبرات",n3:"الشهادات والتعليم",n4:"تواصل",eyebrow:"جودة · تحسين مستمر · تميّز تشغيلي",name:"معتز شبارة",role:"فني ضمان الجودة — Leadprep",loc:"دمياط، مصر · يعمل في بورسعيد",
 li:"صفحتي على لينكدإن",em:"البريد الإلكتروني",ph:"الهاتف",more:"عرض المزيد",less:"عرض أقل",now:"الحالي",
@@ -224,7 +224,7 @@ b:["إجراء فحص بصري بنسبة 100% لأطراف التوصيل في 
 "الحفاظ على منطقة فحص نظيفة ومنظمة ومحكومة وفق مبادئ 5S.",
 "دعم أنشطة تحسين الجودة بالإبلاغ عن العيوب المتكررة والمساهمة في منع العيوب وتحسين العمليات."]},
 {t:"متدرب ميكانيكا الماكينات",c:"المقاولون العرب",d:"يوليو 2017 — سبتمبر 2017 · دمياط الجديدة",b:["تدريب صيفي بورش المعدات الثقيلة: الصيانة الوقائية والتصحيحية، والأنظمة الهيدروليكية، ومحركات الديزل ونقل القدرة.","اكتساب خبرة في سلامة الورش وتخطيط الصيانة والتوثيق الفني."]}]},
-en:{m0:"Home",n5:"Skills",menu:"Menu",cv:"Download CV",top:"Back to top",vf:"Verify",skT1:"Proficiency",skT2:"Software & Tools",qrT:"Scan to open my profile",qrP:"Add this code to your CV and business card so anyone can reach my profile with a single scan.",qrD:"Download QR (PNG)",qrC:"Copy link",qrOk:"Copied ✓",
+en:{m0:"Home",n5:"Skills",menu:"Menu",cv:"Download CV",top:"Back to top",vf:"Verify",skT1:"Proficiency",skT2:"Software & Tools",qrT:"Scan to open my profile",qrD:"Download QR (PNG)",qrC:"Copy link",qrOk:"Copied ✓",
 sk:{lv:[{n:"Microsoft Office",l:"Professional",v:5},{n:"English",l:"Very Good",v:4}],tools:[["BI","Power BI"],["Ps","Adobe Photoshop"],["Id","Adobe InDesign"],["Ai","Adobe Illustrator"],["CAD","AutoCAD"]]},
 n1:"About",n2:"Experience",n3:"Credentials & Education",n4:"Contact",eyebrow:"Quality · Continuous Improvement · Operational Excellence",name:"Moataz Shabara",role:"Quality Assurance Leadprep Technician",loc:"Damietta, Egypt · Based at Port Said plant",
 li:"LinkedIn Profile",em:"Email",ph:"Phone",more:"Show more",less:"Show less",now:"Current",
