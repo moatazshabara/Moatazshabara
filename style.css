@@ -8,8 +8,8 @@ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:en
 html[lang=ar]{--serif:'Amiri',serif;--disp:'Amiri',serif;--sans:'IBM Plex Sans Arabic',system-ui,sans-serif}
 html[lang=ar] *{letter-spacing:0!important;text-transform:none!important}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{background:radial-gradient(ellipse 80% 50% at 50% 0,var(--bg2),var(--bg));color:var(--text);font-family:var(--sans);font-weight:400;line-height:1.75;font-size:1rem;overflow-x:hidden;min-height:100vh}
+html{scroll-behavior:smooth;scroll-padding-top:70px;overflow-x:hidden;-webkit-text-size-adjust:100%}
+body{background:radial-gradient(ellipse 80% 50% at 50% 0,var(--bg2),var(--bg));color:var(--text);font-family:var(--sans);font-weight:400;line-height:1.75;font-size:1rem;overflow-x:clip;min-height:100vh;max-width:100%}
 .wrap{max-width:1020px;margin:auto;padding:0 22px}
 .gt{background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent}
 
@@ -43,7 +43,7 @@ html[dir=rtl] .menu-panel{direction:rtl;text-align:right}
 /* HERO — commanding navy band (same in both themes) */
 .hero-band{--ac:#f3e3a0;--text:#f1ecdb;--muted:#b9bfd1;--g1:#f3e3a0;--g2:#cfa94a;--g3:#8c6a1c;--line:rgba(205,170,80,.38);--card:rgba(255,255,255,.06);
 --gold:linear-gradient(135deg,#f7e9ac,#cfa94a 50%,#9a741f);
-position:relative;color:var(--text);border-bottom:3px solid var(--g2);
+position:relative;overflow:hidden;color:var(--text);border-bottom:3px solid var(--g2);
 background:radial-gradient(ellipse 60% 90% at 85% 0,rgba(207,169,74,.18),transparent 60%),linear-gradient(155deg,var(--navy),var(--navy2))}
 .hero-band::after{content:"";position:absolute;inset:auto 0 0 0;height:1px;background:linear-gradient(90deg,transparent,#f3e3a0,transparent)}
 .hero{display:grid;grid-template-columns:320px 1fr;gap:60px;align-items:center;padding:78px 22px 70px}
@@ -170,9 +170,9 @@ html[dir=rtl] .segs i.f{transform-origin:right}
 .qr[hidden]{display:none}
 .qrbox{background:#fff;padding:14px;border:2px solid var(--g2);box-shadow:0 12px 34px rgba(0,0,0,.28);line-height:0;width:max-content}
 .qrbox img,.qrbox canvas{width:180px!important;height:180px!important;display:block}
-.qrtx h3{font-family:var(--serif);font-size:1.9rem;font-weight:700;line-height:1.2;margin-bottom:6px}
+.qrtx h3{font-family:var(--serif);font-size:2rem;font-weight:700;line-height:1.2}
 .qrtx p{color:var(--muted);font-size:.95rem;max-width:480px}
-.qacts{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.qacts{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
 .qbtn{display:inline-flex;align-items:center;gap:9px;cursor:pointer;padding:12px 22px;font:inherit;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--gold-btn);color:#16120a;border:1px solid transparent;transition:.3s}
 .qbtn svg{width:17px;height:17px;fill:currentColor}
 .qbtn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(207,169,74,.4)}
@@ -198,3 +198,25 @@ footer{padding-bottom:90px}
 /* Arabic: reverse the order of the top links so they read right-to-left */
 html[dir=rtl] .nl a:nth-child(1){order:5}html[dir=rtl] .nl a:nth-child(2){order:4}html[dir=rtl] .nl a:nth-child(3){order:3}html[dir=rtl] .nl a:nth-child(4){order:2}html[dir=rtl] .nl a:nth-child(5){order:1}
 html[dir=rtl] .nl .btn{order:9}
+
+/* ===== Mobile fit: no sideways scroll ===== */
+img,svg,canvas,video{max-width:100%}
+.wrap,.hero>*,.card,.it,.bd,.lv,.tool,.cc,.ci{min-width:0}
+.it h3,.cc b,.ci b,.tool b,.lv b{overflow-wrap:anywhere}
+@media(max-width:820px){
+  .ph{width:min(270px,64vw)}
+  .hero{padding:58px 18px 52px}
+  .wrap{padding:0 16px}
+  .card{padding:24px 20px}
+  .it{padding:20px 18px}
+  .tl{padding-inline-start:22px}
+  .it::before{inset-inline-start:-35px}
+  .it.cur::before{inset-inline-start:-37px}
+}
+@media(max-width:520px){
+  .cg,.c3{grid-template-columns:1fr}
+  .tools{grid-template-columns:1fr}
+  .acts .act{flex:1 1 calc(50% - 12px);justify-content:center;padding:12px 14px}
+  nav{gap:8px}
+  .menu{gap:10px}
+}
