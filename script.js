@@ -250,8 +250,8 @@ b:["Perform 100% visual inspection of automotive terminals to ensure compliance 
 {t:"Machine Mechanics Trainee",c:"The Arab Contractors",d:"Jul 2017 — Sep 2017 · New Damietta, Egypt",b:["Summer training in Heavy Equipment Workshops: preventive and corrective maintenance, hydraulic systems, diesel engines and power transmission.","Gained experience in workshop safety, maintenance planning and technical documentation."]}]}
 };
 const CC=[[
-["ISO 9001:2015 Internal Auditor","Summer Training & Jobs","Jul 2026","اكتب اللينك"],
-["Food Safety System & ISO 22000 Standard","Mansoura University","Sep 2017","اكتب اللينك"],
+["ISO 9001:2015 Internal Auditor","Summer Training & Jobs","Jul 2026","https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/Iso 9001_2015 Internal Auditor Training _ Iso Quality Management Course.jpeg"],
+["Food Safety System & ISO 22000 Standard","Mansoura University","Sep 2017","https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/Food Safety System & ISO 22000 Standard.jpeg"],
 ["Six Sigma: Black Belt","PMI","Nov 2026","https://www.linkedin.com/learning/certificates/ba12c17418f2645a16a40a5a76bed464d32265aaec4a756e44f74338cf72dbe6"],
 ["Organization Planning and Development for the 6σ Black Belt","Kennesaw State University","Aug 2026","https://www.coursera.org/account/accomplishments/records/0FPVFPBJL1YN"],
 ["Six Sigma: Green Belt","PMI","Oct 2026","https://www.linkedin.com/learning/certificates/01547eee97e79c044ea7ac7ee5b44b9d82efd682262837b9eea77f1e024b73d7"],
@@ -272,13 +272,13 @@ const CC=[[
 ["Leadership: Practical Skills","PMI","Nov 2026","https://www.linkedin.com/learning/certificates/681b03a10edd5701a723f9a9a8ef3eb81ac2131701126890ac01c27f565a16c2"],
 ["Leadership Mindsets","PMI","Oct 2026","https://www.linkedin.com/learning/certificates/55c5ad8ebae63acfedafeb5668f4743943b0cc5bd0e7f3e73113fba982258889"],
 ["Outlook: Tips and Tricks","LinkedIn","Nov 2026","https://www.linkedin.com/learning/certificates/61d12e2c2a8f06f31b3bd81edc905c4d8e5fffbf48f917156ea0fe8b695e4382"],
-["Core Management Skills & Business Planning","Amideast Egypt","","اكتب اللينك"],
-["English for the Workplace","Amideast Egypt","","اكتب اللينك"],
-["Workforce Passport Program","Professional Development Foundation","","اكتب اللينك"],
-["Diploma of the Special Life","Egyptian Engineers Syndicate","","اكتب اللينك"],
-["Autodesk AutoCAD Certified","Autodesk","","اكتب اللينك"],
-["Using AutoCAD in Landscape","Mansoura University","","اكتب اللينك"],
-["Graphics","YAT Learning Centers","","اكتب اللينك"]]];
+["Core Management Skills & Business Planning","Amideast Egypt","","https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/Core management skills and business planning training.jpeg"],
+["English for the Workplace","Amideast Egypt","","https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/Certificate of English for the workplace.jpeg"],
+["Workforce Passport Program","Professional Development Foundation","","https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/workforce passport program.jpeg"],
+["Diploma of the Special Life","Egyptian Engineers Syndicate","","https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/Diploma of the special life.jpeg"],
+["Autodesk AutoCAD Certified","Autodesk","","https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/AutoCad.jpeg"],
+["Using AutoCAD in Landscape","Mansoura University","","https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/Using AutoCad Program in Landscape.jpeg"],
+["Graphics","YAT Learning Centers","","https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/Graphics.jpeg"]]];
 const certHTML=d=>CC.map((tr,i)=>`<div class="tier"><h3 class="gt">${d['t'+(i+1)]}</h3><p class="ts">${d['t'+(i+1)+'s']}</p><div class="cg c${i+1}">${tr.map(c=>`<div class="cc"><b>${c[0]}</b><span>${c[1]}${c[2]?' · '+c[2]:''}</span>${/^https?:\/\//.test(c[3])?`<br><a class="vf" href="${c[3]}" target="_blank" rel="noopener">${d.vf} ↗</a>`:''}</div>`).join('')}</div></div>`).join('');
 
 const R=document.documentElement;let L='en';
