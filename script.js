@@ -200,7 +200,13 @@ const TECH_AR=[
 ];
 
 const D={
-ar:{m0:"الرئيسية",n5:"المهارات",menu:"القائمة",cv:"تحميل السيرة الذاتية",top:"للأعلى",vf:"تحقق",skT1:"الكفاءة",skT2:"البرامج والأدوات",qrT:"امسح الكود لفتح صفحتي",qrD:"تحميل الكود PNG",qrC:"نسخ الرابط",qrOk:"تم النسخ ✓",
+ar:{m0:"الرئيسية",n5:"المهارات",n6:"المشاريع",pjB:"مشروع التخرج",gT:"معرض صور المشروع",gS:"اسحب أو اضغط للتكبير",gPrev:"السابق",gNext:"التالي",gClose:"إغلاق",gOpen:"تكبير الصورة",
+pj:{t:"تصنيع وتقييم بذّارة متعددة الأغراض (آلة زراعة محمولة على الجرار)",y:"2018",
+i:"تصميم وتصنيع بذّارة (آلة زراعة) متعددة الأغراض محمولة على الجرار للزراعة الدقيقة لمحاصيل زراعية مختلفة. طُوّرت الآلة لتحسين كفاءة الزراعة، وضمان توزيع منتظم للبذور، وتقليل العمالة اليدوية مع زيادة إنتاجية المحاصيل.",
+fT:"أبرز المميزات",f:["مصممة للتشغيل محمولة على الجرار.","مزوّدة بقادوس لتخزين البذور.","تتضمن آلية قياس للبذور للتحكم في تدفقها وضبطه بدقة.","تفتح خطوط الزراعة (الأخاديد) في التربة.","تضع البذور على العمق المطلوب وبمسافات متسقة.","تغطي البذور بالتربة في نفس العملية.","مناسبة للزراعة الدقيقة في صفوف لمحاصيل مثل الذرة والقطن وعباد الشمس والمحاصيل الصفية المشابهة."],
+rT:"مسؤوليات المشروع",r:["المشاركة في تصميم الآلة وتصنيعها وتجميعها واختبارها.","المساعدة في اختيار المكونات الميكانيكية وتقييم أداء الآلة.","إجراء تقييم الأداء الميداني وتحليل كفاءة الزراعة.","التعاون مع فريق المشروع لتحسين دقة وضع البذور والأداء العام للآلة.","الإسهام في التوثيق الفني وإعداد تقارير المشروع."],
+s:["العمل الجماعي","ورش ميكانيكية"],a:"مرتبط بجامعة دمياط"},
+menu:"القائمة",cv:"تحميل السيرة الذاتية",top:"للأعلى",vf:"تحقق",skT1:"الكفاءة",skT2:"البرامج والأدوات",qrT:"امسح الكود لفتح صفحتي",qrD:"تحميل الكود PNG",qrC:"نسخ الرابط",qrOk:"تم النسخ ✓",
 sk:{lv:[{n:"Microsoft Office",l:"محترف",v:5},{n:"اللغة الإنجليزية",l:"جيد جدًا",v:4}],tools:[["BI","Power BI"],["Ps","Adobe Photoshop"],["Id","Adobe InDesign"],["Ai","Adobe Illustrator"],["CAD","AutoCAD"]]},
 n1:"نبذة",n2:"الخبرات",n3:"الشهادات والتعليم",n4:"تواصل",eyebrow:"جودة · تحسين مستمر · تميّز تشغيلي",name:"معتز شبارة",role:"فني ضمان جودة - ليدبريب",loc:"دمياط، مصر · يعمل في بورسعيد",
 li:"صفحتي على لينكدإن",em:"البريد الإلكتروني",ph:"الهاتف",more:"عرض المزيد",less:"عرض أقل",now:"الحالي",
@@ -224,7 +230,13 @@ b:["إجراء فحص بصري بنسبة 100% لأطراف التوصيل في 
 "الحفاظ على منطقة فحص نظيفة ومنظمة ومحكومة وفق مبادئ 5S.",
 "دعم أنشطة تحسين الجودة بالإبلاغ عن العيوب المتكررة والمساهمة في منع العيوب وتحسين العمليات."]},
 {t:"متدرب ميكانيكا الماكينات",c:"المقاولون العرب",d:"يوليو 2017 — سبتمبر 2017 · دمياط الجديدة",b:["تدريب صيفي بورش المعدات الثقيلة: الصيانة الوقائية والتصحيحية، والأنظمة الهيدروليكية، ومحركات الديزل ونقل القدرة.","اكتساب خبرة في سلامة الورش وتخطيط الصيانة والتوثيق الفني."]}]},
-en:{m0:"Home",n5:"Skills",menu:"Menu",cv:"Download CV",top:"Back to top",vf:"Verify",skT1:"Proficiency",skT2:"Software & Tools",qrT:"Scan to open my profile",qrD:"Download QR (PNG)",qrC:"Copy link",qrOk:"Copied ✓",
+en:{m0:"Home",n5:"Skills",n6:"Projects",pjB:"Graduation Project",gT:"Project Gallery",gS:"Swipe or tap to enlarge",gPrev:"Previous",gNext:"Next",gClose:"Close",gOpen:"Enlarge photo",
+pj:{t:"Manufacturing and Evaluating a Multi-Purpose Seed Drill (Tractor-Mounted Planter)",y:"2018",
+i:"Designed and manufactured a tractor-mounted multi-purpose seed drill (planter) for precision planting of different agricultural crops. The machine was developed to improve planting efficiency, ensure uniform seed distribution, and reduce manual labor while increasing crop productivity.",
+fT:"Key Features",f:["Designed for tractor-mounted operation.","Equipped with a seed hopper for storing seeds.","Integrated a seed metering mechanism to control and regulate seed flow accurately.","Opens planting furrows in the soil.","Places seeds at the required depth with consistent spacing.","Covers the seeds with soil in the same operation.","Suitable for precision row planting of crops such as corn, cotton, sunflower, and similar row crops."],
+rT:"Project Responsibilities",r:["Participated in the design, manufacturing, assembly, and testing of the machine.","Assisted in selecting mechanical components and evaluating machine performance.","Conducted field performance evaluation and analyzed planting efficiency.","Collaborated with the project team to improve seed placement accuracy and overall machine performance.","Contributed to technical documentation and project reporting."],
+s:["Teamwork","Mechanical Workshops"],a:"Associated with Damietta University"},
+menu:"Menu",cv:"Download CV",top:"Back to top",vf:"Verify",skT1:"Proficiency",skT2:"Software & Tools",qrT:"Scan to open my profile",qrD:"Download QR (PNG)",qrC:"Copy link",qrOk:"Copied ✓",
 sk:{lv:[{n:"Microsoft Office",l:"Professional",v:5},{n:"English",l:"Very Good",v:4}],tools:[["BI","Power BI"],["Ps","Adobe Photoshop"],["Id","Adobe InDesign"],["Ai","Adobe Illustrator"],["CAD","AutoCAD"]]},
 n1:"About",n2:"Experience",n3:"Credentials & Education",n4:"Contact",eyebrow:"Quality · Continuous Improvement · Operational Excellence",name:"Moataz Shabara",role:"Leadprep QA Technician",loc:"Damietta, Egypt · Based at Port Said plant",
 li:"LinkedIn Profile",em:"Email",ph:"Phone",more:"Show more",less:"Show less",now:"Current",
@@ -282,13 +294,14 @@ const CC=[[
 const certHTML=d=>CC.map((tr,i)=>`<div class="tier"><h3 class="gt">${d['t'+(i+1)]}</h3><p class="ts">${d['t'+(i+1)+'s']}</p><div class="cg c${i+1}">${tr.map(c=>`<div class="cc"><b>${c[0]}</b><span>${c[1]}${c[2]?' · '+c[2]:''}</span>${/^https?:\/\//.test(c[3])?`<br><a class="vf" href="${c[3]}" target="_blank" rel="noopener">${d.vf} ↗</a>`:''}</div>`).join('')}</div></div>`).join('');
 
 const R=document.documentElement;let L='en';
-const SEC=[['home','m0'],['about','n1'],['exp','n2'],['skills','n5'],['cred','n3'],['contact','n4']];
+const SEC=[['home','m0'],['about','n1'],['exp','n2'],['projects','n6'],['skills','n5'],['cred','n3'],['contact','n4']];
 function draw(){const d=D[L];R.lang=L;R.dir=L==='ar'?'rtl':'ltr';
 document.querySelectorAll('[data-i]').forEach(e=>e.textContent=d[e.dataset.i]);
 lang.textContent=L==='ar'?'EN':'عربي';
 skillsBox.innerHTML=`<p class="sub">${d.skT1}</p><div class="sk-grid">${d.sk.lv.map(s=>`<div class="lv"><div class="row"><b>${s.n}</b><span class="lbl">${s.l}</span></div><div class="segs">${[1,2,3,4,5].map(k=>`<i class="${k<=s.v?'f':''}" style="--k:${k}"></i>`).join('')}</div></div>`).join('')}</div><p class="sub">${d.skT2}</p><div class="tools">${d.sk.tools.map(t=>`<div class="tool"><span class="mono">${t[0]}</span><b>${t[1]}</b></div>`).join('')}</div>`;
 menuPanel.innerHTML=SEC.map((s,i)=>`<a href="#${s[0]}"><small>0${i+1}</small>${d[s[1]]}</a>`).join('');
 toTop.setAttribute('aria-label',d.top);toTop.title=d.top;cvBtn.setAttribute('aria-label',d.cv);menuBtn.setAttribute('aria-label',d.menu);
+renderProject();
 tags.innerHTML=d.skills.map(s=>`<span class="tag">${s}</span>`).join('');
 certs.innerHTML=certHTML(d);
 tl.innerHTML=d.exp.map((x,i)=>`<article class="it${x.cur?' cur':''}"><h3>${x.t}${x.cur?`<span class="now">${d.now}</span>`:''}</h3><div class="co">${x.c}</div><span class="dt">${x.d}</span><div class="bd" id="bd${i}">${x.o?`<p class="ov">${x.o}</p>`:''}${x.g?x.g.map((g,j)=>`<h4>${j+1}. ${g.h}</h4><ul>${g.p.map(b=>`<li>${b}</li>`).join('')}</ul>`).join(''):`<ul>${x.b.map(b=>`<li>${b}</li>`).join('')}</ul>`}</div><button class="more" type="button" aria-expanded="false" aria-controls="bd${i}">${d.more}</button></article>`).join('');
@@ -299,6 +312,85 @@ b.setAttribute('aria-expanded',o);b.textContent=o?D[L].less:D[L].more});
 lang.onclick=()=>{L=L==='ar'?'en':'ar';draw()};
 theme.onclick=()=>{const dk=R.dataset.theme==='dark';R.dataset.theme=dk?'light':'dark';
 const m=document.querySelector('meta[name="theme-color"]');if(m)m.content=dk?'#f8f5ec':'#080d19'};
+
+
+/* ---------- Project gallery ----------
+   ضع رابط كل صورة مكان "اكتب اللينك" (رابط كامل https أو مسار ملف مثل images/team.jpg) */
+const GAL=[
+{src:'اكتب اللينك',en:'Team With Prof: Moheb Elshrabasy',ar:'الفريق مع الأستاذ الدكتور: محب الشرباصي'},
+{src:'اكتب اللينك',en:'The Team with the college dean and some professors',ar:'الفريق مع عميد الكلية وعدد من الأساتذة'},
+{src:'اكتب اللينك',en:'The Egyptian newspaper (Al-Rai) publishes the graduation project',ar:'جريدة «الرأي» المصرية تنشر مشروع التخرج'},
+{src:'اكتب اللينك',en:'The graduation project',ar:'مشروع التخرج'},
+{src:'اكتب اللينك',en:'Machine tank with a board displaying the team names',ar:'خزان الماكينة مع لوحة تعرض أسماء الفريق'}];
+const imgOK=s=>/^(https?:\/\/\S+|[\w\-./%]+\.(jpe?g|png|webp|avif|gif))(\?\S*)?$/i.test((s||'').trim());
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const capOf=g=>L==='ar'?g.ar:g.en;
+const rtl=()=>R.dir==='rtl';
+const CAM='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 011 1v9a1 1 0 01-1 1H4a1 1 0 01-1-1V9a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></svg>';
+const CHEV='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>';
+const EXPD='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
+let gi=0,gT=null,gPause=false,gSeen=false,gIO=null;
+const GAP=6500,REDUCE=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function renderProject(){const d=D[L],p=d.pj;
+const slides=GAL.map((g,i)=>imgOK(g.src)?`<figure class="sl${i===gi?' on':''}" data-i="${i}"><img class="bg" src="${esc(g.src)}" alt="" aria-hidden="true" loading="lazy"><img class="fg" src="${esc(g.src)}" alt="${esc(capOf(g))}" loading="lazy" draggable="false"></figure>`:`<figure class="sl tile${i===gi?' on':''}" data-i="${i}"><div class="pt">${CAM}<b>${pad(i+1)}</b></div></figure>`).join('');
+const thumbs=GAL.map((g,i)=>`<button class="th${i===gi?' on':''}" type="button" data-g="go" data-i="${i}" aria-label="${esc(capOf(g))}">${imgOK(g.src)?`<img src="${esc(g.src)}" alt="" loading="lazy" draggable="false">`:`<span>${pad(i+1)}</span>`}</button>`).join('');
+projBox.innerHTML=`<article class="pj card"><div class="pj-top"><span class="pj-badge">${d.pjB}</span><span class="pj-date">${p.y}</span></div>
+<h3>${p.t}</h3><p class="pj-intro">${p.i}</p>
+<div class="pj-grid"><div><h4>${p.fT}</h4><ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul></div><div><h4>${p.rT}</h4><ul>${p.r.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>
+<div class="pj-foot"><div class="tags">${p.s.map(s=>`<span class="tag">${s}</span>`).join('')}</div><span class="pj-assoc">◆ ${p.a}</span></div></article>
+<div class="gal"><h3 class="gal-h gt">${d.gT}</h3><p class="gal-s">${d.gS}</p>
+<div class="stage" id="gStage" tabindex="0" role="group" aria-roledescription="carousel" aria-label="${d.gT}">${slides}
+<div class="gcap"><span class="gnum" id="gNum"></span><p id="gCap"></p></div>
+<button class="gbtn prev" type="button" data-g="prev" aria-label="${d.gPrev}">${CHEV}</button><button class="gbtn next" type="button" data-g="next" aria-label="${d.gNext}">${CHEV}</button>
+<button class="gbtn open" type="button" data-g="open" aria-label="${d.gOpen}">${EXPD}</button>
+<div class="gbar"><i id="gBar"></i></div></div>
+<div class="thumbs" id="gThumbs">${thumbs}</div></div>`;
+const g=projBox.querySelector('.gal');
+g.addEventListener('mouseenter',()=>gSetPause(true));g.addEventListener('mouseleave',()=>gSetPause(false));
+g.addEventListener('focusin',()=>gSetPause(true));g.addEventListener('focusout',()=>gSetPause(false));
+if(gIO)gIO.disconnect();gIO=new IntersectionObserver(es=>{gSeen=es[0].isIntersecting;gSchedule()},{threshold:.35});gIO.observe(g);
+lbPrev.setAttribute('aria-label',d.gPrev);lbNext.setAttribute('aria-label',d.gNext);lbX.setAttribute('aria-label',d.gClose);
+gShow()}
+
+function gShow(){document.querySelectorAll('#gStage .sl').forEach(s=>s.classList.toggle('on',+s.dataset.i===gi));
+const th=[...document.querySelectorAll('#gThumbs .th')];th.forEach(t=>t.classList.toggle('on',+t.dataset.i===gi));
+const cur=th[gi];if(cur){const b=gThumbs.getBoundingClientRect(),r=cur.getBoundingClientRect();gThumbs.scrollBy({left:(r.left+r.width/2)-(b.left+b.width/2),behavior:'smooth'})}
+gNum.textContent=pad(gi+1)+' / '+pad(GAL.length);gCap.textContent=capOf(GAL[gi]);gCap.classList.remove('in');void gCap.offsetWidth;gCap.classList.add('in');
+if(lb.classList.contains('open'))lbRender();gSchedule()}
+function gGo(n){gi=(n+GAL.length)%GAL.length;gShow()}
+function gSetPause(v){gPause=v;gSchedule(v)}
+function gSchedule(keepBar){clearTimeout(gT);const g=document.querySelector('.gal');if(!g)return;
+const off=REDUCE||GAL.length<2;g.classList.toggle('noauto',off);
+const stop=off||gPause||!gSeen||document.hidden||lb.classList.contains('open');g.classList.toggle('paused',stop);
+const bar=document.getElementById('gBar');if(bar&&keepBar!==true){bar.style.animation='none';void bar.offsetWidth;bar.style.animation=''}
+if(!stop)gT=setTimeout(()=>gGo(gi+1),GAP)}
+document.addEventListener('visibilitychange',()=>gSchedule());
+
+/* click + swipe on the stage */
+let sx=null,sy=0;
+projBox.addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(!b)return;const a=b.dataset.g;
+if(a==='prev')gGo(gi-1);else if(a==='next')gGo(gi+1);else if(a==='go')gGo(+b.dataset.i);else if(a==='open')lbOpen()});
+projBox.addEventListener('pointerdown',e=>{if(e.target.closest('.gbtn'))return;if(e.target.closest('#gStage')){sx=e.clientX;sy=e.clientY}});
+projBox.addEventListener('pointerup',e=>{if(sx===null)return;const dx=e.clientX-sx,dy=e.clientY-sy;sx=null;
+if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy))gGo(gi+(((dx<0)!==rtl())?1:-1));else if(Math.abs(dx)<8&&Math.abs(dy)<8)lbOpen()});
+projBox.addEventListener('pointercancel',()=>{sx=null});
+
+/* lightbox */
+function lbRender(){const g=GAL[gi];lbStage.innerHTML=imgOK(g.src)?`<img src="${esc(g.src)}" alt="${esc(capOf(g))}" draggable="false">`:`<div class="lbtile">${CAM}<b>${pad(gi+1)}</b></div>`;
+lbCap.textContent=capOf(g);lbNum.textContent=pad(gi+1)+' / '+pad(GAL.length)}
+function lbOpen(){lb.classList.add('open');lb.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';lbRender();gSchedule();lbX.focus()}
+function lbClose(){lb.classList.remove('open');lb.setAttribute('aria-hidden','true');document.body.style.overflow='';gSchedule()}
+lbX.onclick=lbClose;lbPrev.onclick=()=>gGo(gi-1);lbNext.onclick=()=>gGo(gi+1);
+lb.addEventListener('click',e=>{if(e.target===lb||e.target===lbStage)lbClose()});
+let lx=null,ly=0;
+lbStage.addEventListener('pointerdown',e=>{lx=e.clientX;ly=e.clientY});
+lbStage.addEventListener('pointerup',e=>{if(lx===null)return;const dx=e.clientX-lx,dy=e.clientY-ly;lx=null;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy))gGo(gi+(((dx<0)!==rtl())?1:-1))});
+document.addEventListener('keydown',e=>{const o=lb.classList.contains('open'),f=document.activeElement&&document.activeElement.id==='gStage';
+if(e.key==='Escape'&&o){lbClose();return}
+if((e.key==='ArrowRight'||e.key==='ArrowLeft')&&(o||f)){e.preventDefault();gGo(gi+(((e.key==='ArrowRight')!==rtl())?1:-1))}
+if(e.key==='Enter'&&f){e.preventDefault();lbOpen()}});
 
 /* ---------- Dropdown menu (top-left) ---------- */
 function setMenu(o){menuWrap.classList.toggle('open',o);menuBtn.setAttribute('aria-expanded',o)}
