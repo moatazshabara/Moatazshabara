@@ -36,7 +36,7 @@
     <div class="menu-panel" id="menuPanel" role="navigation"></div>
     <span class="logo gt">M · S</span>
   </div>
-  <div class="nl"><a href="#about" data-i="n1"></a><a href="#exp" data-i="n2"></a><a href="#skills" data-i="n5"></a><a href="#cred" data-i="n3"></a><a href="#contact" data-i="n4"></a>
+  <div class="nl"><a href="#about" data-i="n1"></a><a href="#exp" data-i="n2"></a><a href="#projects" data-i="n6"></a><a href="#skills" data-i="n5"></a><a href="#cred" data-i="n3"></a><a href="#contact" data-i="n4"></a>
   <button class="btn" id="lang" type="button">EN</button><button class="btn" id="theme" type="button" aria-label="Theme"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="display:block"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 010 18z" fill="currentColor"/></svg></button></div>
   <div class="prog" id="prog"></div>
 </nav>
@@ -73,6 +73,10 @@
 
 <section id="exp" class="rv"><h2 class="gt" data-i="n2"></h2><div class="dv"><i></i></div><div class="tl" id="tl"></div></section>
 
+<section id="projects" class="rv"><h2 class="gt" data-i="n6"></h2><div class="dv"><i></i></div>
+  <div id="projBox"></div>
+</section>
+
 <section id="skills" class="rv"><h2 class="gt" data-i="n5"></h2><div class="dv"><i></i></div>
   <div id="skillsBox"></div>
 </section>
@@ -106,6 +110,15 @@
   </div>
 </section>
 <footer>© <span id="yr"></span> MOATAZ SHABARA</footer>
+</div>
+
+<!-- Photo lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-hidden="true">
+  <button class="gbtn lbx" id="lbX" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="lb-stage" id="lbStage"></div>
+  <button class="gbtn prev lbn" id="lbPrev" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="gbtn next lbn" id="lbNext" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <div class="lb-bar"><span class="gnum" id="lbNum"></span><p id="lbCap"></p></div>
 </div>
 
 <!-- Floating buttons -->
