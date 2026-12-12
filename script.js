@@ -317,11 +317,11 @@ const m=document.querySelector('meta[name="theme-color"]');if(m)m.content=dk?'#f
 /* ---------- Project gallery ----------
    ضع رابط كل صورة مكان "اكتب اللينك" (رابط كامل https أو مسار ملف مثل images/team.jpg) */
 const GAL=[
-{src:'اكتب اللينك',en:'Team With Prof: Moheb Elshrabasy',ar:'الفريق مع الأستاذ الدكتور: محب الشرباصي'},
-{src:'اكتب اللينك',en:'The Team with the college dean and some professors',ar:'الفريق مع عميد الكلية وعدد من الأساتذة'},
-{src:'اكتب اللينك',en:'The Egyptian newspaper (Al-Rai) publishes the graduation project',ar:'جريدة «الرأي» المصرية تنشر مشروع التخرج'},
-{src:'اكتب اللينك',en:'The graduation project',ar:'مشروع التخرج'},
-{src:'اكتب اللينك',en:'Machine tank with a board displaying the team names',ar:'خزان الماكينة مع لوحة تعرض أسماء الفريق'}];
+{src:'https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/1785344353747.jpeg',en:'Team With Prof: Moheb Elshrabasy',ar:'الفريق مع الأستاذ الدكتور: محب الشرباصي'},
+{src:'https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/1785344344999.jpeg',en:'The Team with the college dean and some professors',ar:'الفريق مع عميد الكلية وعدد من الأساتذة'},
+{src:'https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/1785344345018.jpeg',en:'The Egyptian newspaper (Al-Rai) publishes the graduation project',ar:'جريدة «الرأي» المصرية تنشر مشروع التخرج'},
+{src:'https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/1785344353815.jpeg',en:'The graduation project',ar:'مشروع التخرج'},
+{src:'https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/1785345129939.jpeg',en:'Machine tank with a board displaying the team names',ar:'خزان الماكينة مع لوحة تعرض أسماء الفريق'}];
 const imgOK=s=>/^(https?:\/\/\S+|[\w\-./%]+\.(jpe?g|png|webp|avif|gif))(\?\S*)?$/i.test((s||'').trim());
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
