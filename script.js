@@ -200,7 +200,7 @@ const TECH_AR=[
 ];
 
 const D={
-ar:{m0:"الرئيسية",n5:"المهارات",n6:"المشاريع",pjB:"مشروع التخرج",gT:"معرض صور المشروع",gS:"اسحب أو اضغط للتكبير",gPrev:"السابق",gNext:"التالي",gClose:"إغلاق",gOpen:"تكبير الصورة",
+ar:{m0:"الرئيسية",n5:"المهارات",n6:"المشاريع",cPrev:"معاينة",lbOrig:"فتح الأصل ↗",cCopy:"نسخ",copied:"تم النسخ ✓",qrSh:"مشاركة",shareText:"السيرة الذاتية لمعتز شبارة — فني ضمان جودة",cfT:"أرسل لي رسالة",cfP:"عندك فرصة عمل أو استفسار؟ اكتب لي وسأرد عليك في أقرب وقت.",cfN:"الاسم",cfE:"البريد الإلكتروني",cfM:"رسالتك",cfS:"إرسال الرسالة",cfSending:"جاري الإرسال…",cfOk:"تم إرسال رسالتك بنجاح، شكرًا لك!",cfErr:"حدث خطأ أثناء الإرسال. حاول مرة أخرى أو راسلني مباشرة على البريد الإلكتروني.",pjB:"مشروع التخرج",gT:"معرض صور المشروع",gS:"اسحب أو اضغط للتكبير",gPrev:"السابق",gNext:"التالي",gClose:"إغلاق",gOpen:"تكبير الصورة",
 pj:{t:"تصنيع وتقييم بذّارة متعددة الأغراض (آلة زراعة محمولة على الجرار)",y:"2018",
 i:"تصميم وتصنيع بذّارة (آلة زراعة) متعددة الأغراض محمولة على الجرار للزراعة الدقيقة لمحاصيل زراعية مختلفة. طُوّرت الآلة لتحسين كفاءة الزراعة، وضمان توزيع منتظم للبذور، وتقليل العمالة اليدوية مع زيادة إنتاجية المحاصيل.",
 fT:"أبرز المميزات",f:["مصممة للتشغيل محمولة على الجرار.","مزوّدة بقادوس لتخزين البذور.","تتضمن آلية قياس للبذور للتحكم في تدفقها وضبطه بدقة.","تفتح خطوط الزراعة (الأخاديد) في التربة.","تضع البذور على العمق المطلوب وبمسافات متسقة.","تغطي البذور بالتربة في نفس العملية.","مناسبة للزراعة الدقيقة في صفوف لمحاصيل مثل الذرة والقطن وعباد الشمس والمحاصيل الصفية المشابهة."],
@@ -230,7 +230,7 @@ b:["إجراء فحص بصري بنسبة 100% لأطراف التوصيل في 
 "الحفاظ على منطقة فحص نظيفة ومنظمة ومحكومة وفق مبادئ 5S.",
 "دعم أنشطة تحسين الجودة بالإبلاغ عن العيوب المتكررة والمساهمة في منع العيوب وتحسين العمليات."]},
 {t:"متدرب ميكانيكا الماكينات",c:"المقاولون العرب",d:"يوليو 2017 — سبتمبر 2017 · دمياط الجديدة",b:["تدريب صيفي بورش المعدات الثقيلة: الصيانة الوقائية والتصحيحية، والأنظمة الهيدروليكية، ومحركات الديزل ونقل القدرة.","اكتساب خبرة في سلامة الورش وتخطيط الصيانة والتوثيق الفني."]}]},
-en:{m0:"Home",n5:"Skills",n6:"Projects",pjB:"Graduation Project",gT:"Project Gallery",gS:"Swipe or tap to enlarge",gPrev:"Previous",gNext:"Next",gClose:"Close",gOpen:"Enlarge photo",
+en:{m0:"Home",n5:"Skills",n6:"Projects",cPrev:"Preview",lbOrig:"Open original ↗",cCopy:"Copy",copied:"Copied ✓",qrSh:"Share",shareText:"Moataz Shabara — Leadprep QA Technician",cfT:"Send me a message",cfP:"Have an opportunity or a question? Write to me and I will reply as soon as possible.",cfN:"Your name",cfE:"Email address",cfM:"Your message",cfS:"Send message",cfSending:"Sending…",cfOk:"Thank you! Your message has been sent.",cfErr:"Something went wrong. Please try again or email me directly.",pjB:"Graduation Project",gT:"Project Gallery",gS:"Swipe or tap to enlarge",gPrev:"Previous",gNext:"Next",gClose:"Close",gOpen:"Enlarge photo",
 pj:{t:"Manufacturing and Evaluating a Multi-Purpose Seed Drill (Tractor-Mounted Planter)",y:"2018",
 i:"Designed and manufactured a tractor-mounted multi-purpose seed drill (planter) for precision planting of different agricultural crops. The machine was developed to improve planting efficiency, ensure uniform seed distribution, and reduce manual labor while increasing crop productivity.",
 fT:"Key Features",f:["Designed for tractor-mounted operation.","Equipped with a seed hopper for storing seeds.","Integrated a seed metering mechanism to control and regulate seed flow accurately.","Opens planting furrows in the soil.","Places seeds at the required depth with consistent spacing.","Covers the seeds with soil in the same operation.","Suitable for precision row planting of crops such as corn, cotton, sunflower, and similar row crops."],
@@ -264,26 +264,26 @@ b:["Perform 100% visual inspection of automotive terminals to ensure compliance 
 const CC=[[
 ["ISO 9001:2015 Internal Auditor","Summer Training & Jobs","Jul 2026","https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/Iso 9001_2015 Internal Auditor Training _ Iso Quality Management Course.jpeg"],
 ["Food Safety System & ISO 22000 Standard","Mansoura University","Sep 2017","https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/Food Safety System & ISO 22000 Standard.jpeg"],
-["Six Sigma: Black Belt","PMI","Nov 2026","https://www.linkedin.com/learning/certificates/ba12c17418f2645a16a40a5a76bed464d32265aaec4a756e44f74338cf72dbe6"],
-["Organization Planning and Development for the 6σ Black Belt","Kennesaw State University","Aug 2026","https://www.coursera.org/account/accomplishments/records/0FPVFPBJL1YN"],
-["Six Sigma: Green Belt","PMI","Oct 2026","https://www.linkedin.com/learning/certificates/01547eee97e79c044ea7ac7ee5b44b9d82efd682262837b9eea77f1e024b73d7"],
-["Basics of Lean Six Sigma: Green Belt","Alison","Jul 2026","https://alison.com/verify/6af8e46098"],
-["Lean Six Sigma: Green Belt Fundamentals","Alison","Jul 2026","https://alison.com/verify/79e163e07f"],
-["Lean Six Sigma: Analyze, Improve, and Control Tools","PMI","Oct 2026","https://www.linkedin.com/learning/certificates/16d52e97f09a213a5a0867897cabbc536abc30ff34ae3c2e1488fdcd45289009"],
-["Six Sigma Yellow Belt","NASBA","Oct 2026","https://www.linkedin.com/learning/certificates/9c4838f3ecac114b9510e564f2f60a26ace7e11b3536f76af91e7f16718502cf?trk=share_certificate"],
-["IATF 16949:2016 – Quality Management System Specifics for Automotive Industry","Alison","Aug 2026","https://alison.com/verify/8adf26f59c"],
-["Good Manufacturing Practices (GMP)","Alison","Aug 2026","https://alison.com/verify/86ccee4adf"]],[
-["Quality Management for Operational Excellence","PMI","Oct 2026","https://www.linkedin.com/learning/certificates/76dd0a4b115cd556d187fb53e46940fd13556f25423eeaaa03f76d2c0a01938f"],
-["Project Management Foundations: Quality","PMI","Oct 2026","https://www.linkedin.com/learning/certificates/cef38ae4677a5f611bfd3bc4517b0e340160779f833820361ff7ee89c150c73e"],
-["Root Cause Analysis: Getting to the Root of Business Problems","PMI","Oct 2026","https://www.linkedin.com/learning/certificates/537b471dd70435273e263f994d69cae32f4c6c58f9fe18e45ad4d1185e4a0f0b?trk=share_certificate"],
-["A3 Problem Solving for Continuous Improvement","PMI","Oct 2026","https://www.linkedin.com/learning/certificates/34a2a1b6d81cad6c30a01ad6b4b77e95d5b36ab44b529ee95923bac5b35149c5?trk=share_certificate"],
-["Process Improvement Foundations","PMI","Oct 2026","https://www.linkedin.com/learning/certificates/9b17e94cdb1f22acc2244912734aaba00b99ad96542cc16af2e76a882af93c5d"],
-["Gemba Kaizen: A Commonsense Approach to Continuous Improvement","LinkedIn","Oct 2026","https://www.linkedin.com/learning/certificates/8bb7d5c5c0594389bd5c77bd869d1051845c216c5b39b951cb8b4787891a7717"],
-["Stay Lean with Kanban","PMI","Nov 2026","https://www.linkedin.com/learning/certificates/039241e249d186553e42abb49efa0df89d0d1554a45cc1c9194a8b613b5e506e"]],[
-["Project Management Foundations","PMI","Oct 2026","https://www.linkedin.com/learning/certificates/a82c1c5e5cd6001f501070bfefe4b0bca956ffb8626ce6af651f6a4b7e30f174"],
-["Leadership: Practical Skills","PMI","Nov 2026","https://www.linkedin.com/learning/certificates/681b03a10edd5701a723f9a9a8ef3eb81ac2131701126890ac01c27f565a16c2"],
-["Leadership Mindsets","PMI","Oct 2026","https://www.linkedin.com/learning/certificates/55c5ad8ebae63acfedafeb5668f4743943b0cc5bd0e7f3e73113fba982258889"],
-["Outlook: Tips and Tricks","LinkedIn","Nov 2026","https://www.linkedin.com/learning/certificates/61d12e2c2a8f06f31b3bd81edc905c4d8e5fffbf48f917156ea0fe8b695e4382"],
+["Six Sigma: Black Belt","PMI","Nov 2026","https://www.linkedin.com/learning/certificates/ba12c17418f2645a16a40a5a76bed464d32265aaec4a756e44f74338cf72dbe6","اكتب اللينك"],
+["Organization Planning and Development for the 6σ Black Belt","Kennesaw State University","Aug 2026","https://www.coursera.org/account/accomplishments/records/0FPVFPBJL1YN","اكتب اللينك"],
+["Six Sigma: Green Belt","PMI","Oct 2026","https://www.linkedin.com/learning/certificates/01547eee97e79c044ea7ac7ee5b44b9d82efd682262837b9eea77f1e024b73d7","اكتب اللينك"],
+["Basics of Lean Six Sigma: Green Belt","Alison","Jul 2026","https://alison.com/verify/6af8e46098","اكتب اللينك"],
+["Lean Six Sigma: Green Belt Fundamentals","Alison","Jul 2026","https://alison.com/verify/79e163e07f","اكتب اللينك"],
+["Lean Six Sigma: Analyze, Improve, and Control Tools","PMI","Oct 2026","https://www.linkedin.com/learning/certificates/16d52e97f09a213a5a0867897cabbc536abc30ff34ae3c2e1488fdcd45289009","اكتب اللينك"],
+["Six Sigma Yellow Belt","NASBA","Oct 2026","https://www.linkedin.com/learning/certificates/9c4838f3ecac114b9510e564f2f60a26ace7e11b3536f76af91e7f16718502cf?trk=share_certificate","اكتب اللينك"],
+["IATF 16949:2016 – Quality Management System Specifics for Automotive Industry","Alison","Aug 2026","https://alison.com/verify/8adf26f59c","اكتب اللينك"],
+["Good Manufacturing Practices (GMP)","Alison","Aug 2026","https://alison.com/verify/86ccee4adf","اكتب اللينك"]],[
+["Quality Management for Operational Excellence","PMI","Oct 2026","https://www.linkedin.com/learning/certificates/76dd0a4b115cd556d187fb53e46940fd13556f25423eeaaa03f76d2c0a01938f","اكتب اللينك"],
+["Project Management Foundations: Quality","PMI","Oct 2026","https://www.linkedin.com/learning/certificates/cef38ae4677a5f611bfd3bc4517b0e340160779f833820361ff7ee89c150c73e","اكتب اللينك"],
+["Root Cause Analysis: Getting to the Root of Business Problems","PMI","Oct 2026","https://www.linkedin.com/learning/certificates/537b471dd70435273e263f994d69cae32f4c6c58f9fe18e45ad4d1185e4a0f0b?trk=share_certificate","اكتب اللينك"],
+["A3 Problem Solving for Continuous Improvement","PMI","Oct 2026","https://www.linkedin.com/learning/certificates/34a2a1b6d81cad6c30a01ad6b4b77e95d5b36ab44b529ee95923bac5b35149c5?trk=share_certificate","اكتب اللينك"],
+["Process Improvement Foundations","PMI","Oct 2026","https://www.linkedin.com/learning/certificates/9b17e94cdb1f22acc2244912734aaba00b99ad96542cc16af2e76a882af93c5d","اكتب اللينك"],
+["Gemba Kaizen: A Commonsense Approach to Continuous Improvement","LinkedIn","Oct 2026","https://www.linkedin.com/learning/certificates/8bb7d5c5c0594389bd5c77bd869d1051845c216c5b39b951cb8b4787891a7717","اكتب اللينك"],
+["Stay Lean with Kanban","PMI","Nov 2026","https://www.linkedin.com/learning/certificates/039241e249d186553e42abb49efa0df89d0d1554a45cc1c9194a8b613b5e506e","اكتب اللينك"]],[
+["Project Management Foundations","PMI","Oct 2026","https://www.linkedin.com/learning/certificates/a82c1c5e5cd6001f501070bfefe4b0bca956ffb8626ce6af651f6a4b7e30f174","اكتب اللينك"],
+["Leadership: Practical Skills","PMI","Nov 2026","https://www.linkedin.com/learning/certificates/681b03a10edd5701a723f9a9a8ef3eb81ac2131701126890ac01c27f565a16c2","اكتب اللينك"],
+["Leadership Mindsets","PMI","Oct 2026","https://www.linkedin.com/learning/certificates/55c5ad8ebae63acfedafeb5668f4743943b0cc5bd0e7f3e73113fba982258889","اكتب اللينك"],
+["Outlook: Tips and Tricks","LinkedIn","Nov 2026","https://www.linkedin.com/learning/certificates/61d12e2c2a8f06f31b3bd81edc905c4d8e5fffbf48f917156ea0fe8b695e4382","اكتب اللينك"],
 ["Core Management Skills & Business Planning","Amideast Egypt","","https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/Core management skills and business planning training.jpeg"],
 ["English for the Workplace","Amideast Egypt","","https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/Certificate of English for the workplace.jpeg"],
 ["Workforce Passport Program","Professional Development Foundation","","https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/workforce passport program.jpeg"],
@@ -291,7 +291,19 @@ const CC=[[
 ["Autodesk AutoCAD Certified","Autodesk","","https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/AutoCad.jpeg"],
 ["Using AutoCAD in Landscape","Mansoura University","","https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/Using AutoCad Program in Landscape.jpeg"],
 ["Graphics","YAT Learning Centers","","https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/Graphics.jpeg"]]];
-const certHTML=d=>CC.map((tr,i)=>`<div class="tier"><h3 class="gt">${d['t'+(i+1)]}</h3><p class="ts">${d['t'+(i+1)+'s']}</p><div class="cg c${i+1}">${tr.map(c=>`<div class="cc"><b>${c[0]}</b><span>${c[1]}${c[2]?' · '+c[2]:''}</span>${/^https?:\/\//.test(c[3])?`<br><a class="vf" href="${c[3]}" target="_blank" rel="noopener">${d.vf} ↗</a>`:''}</div>`).join('')}</div></div>`).join('');
+const isImg=u=>/\.(jpe?g|png|webp|gif|avif)(\?|#|$)/i.test(u||'');
+const isUrl=u=>/^https?:\/\//.test((u||'').trim());
+const encU=u=>String(u||'').trim().replace(/ /g,'%20');
+/* صورة الشهادة: العنصر الخامس (c[4]) لو كان رابط صورة، وإلا العنصر الرابع لو كان صورة */
+const certImg=c=>isImg(c[4])?c[4].trim():(isUrl(c[3])&&isImg(c[3])?c[3]:'');
+/* رابط التحقق: العنصر الرابع لو كان صفحة (مش صورة) */
+const certLink=c=>isUrl(c[3])&&!isImg(c[3])?c[3]:'';
+const CERT_IMG=[];
+CC.forEach(tr=>tr.forEach(c=>{const im=certImg(c);if(im){const lk=certLink(c);c._k=CERT_IMG.length;CERT_IMG.push({src:encU(im),cap:c[0],sub:c[1]+(c[2]?' \u00b7 '+c[2]:''),link:encU(lk||im),lk:lk?'vf':'orig'})}}));
+const EYE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>';
+const certHTML=d=>CC.map((tr,i)=>`<div class="tier"><h3 class="gt">${d['t'+(i+1)]}</h3><p class="ts">${d['t'+(i+1)+'s']}</p><div class="cg c${i+1}">${tr.map(c=>{const pv=c._k!==undefined,lk=certLink(c);
+const acts=(pv?`<em class="pvl">${EYE}${d.cPrev}</em>`:'')+(lk?`<a class="vf" href="${encU(lk)}" target="_blank" rel="noopener">${d.vf} \u2197</a>`:'');
+return `<div class="cc${pv?' pv':''}"${pv?` data-ck="${c._k}" tabindex="0" role="button" aria-label="${d.cPrev}: ${c[0].replace(/"/g,'')}"`:''}><b>${c[0]}</b><span>${c[1]}${c[2]?' \u00b7 '+c[2]:''}</span>${acts?`<div class="cact">${acts}</div>`:''}</div>`}).join('')}</div></div>`).join('');
 
 const R=document.documentElement;let L='en';
 const SEC=[['home','m0'],['about','n1'],['exp','n2'],['projects','n6'],['skills','n5'],['cred','n3'],['contact','n4']];
@@ -300,12 +312,12 @@ document.querySelectorAll('[data-i]').forEach(e=>e.textContent=d[e.dataset.i]);
 lang.textContent=L==='ar'?'EN':'عربي';
 skillsBox.innerHTML=`<p class="sub">${d.skT1}</p><div class="sk-grid">${d.sk.lv.map(s=>`<div class="lv"><div class="row"><b>${s.n}</b><span class="lbl">${s.l}</span></div><div class="segs">${[1,2,3,4,5].map(k=>`<i class="${k<=s.v?'f':''}" style="--k:${k}"></i>`).join('')}</div></div>`).join('')}</div><p class="sub">${d.skT2}</p><div class="tools">${d.sk.tools.map(t=>`<div class="tool"><span class="mono">${t[0]}</span><b>${t[1]}</b></div>`).join('')}</div>`;
 menuPanel.innerHTML=SEC.map((s,i)=>`<a href="#${s[0]}"><small>0${i+1}</small>${d[s[1]]}</a>`).join('');
-toTop.setAttribute('aria-label',d.top);toTop.title=d.top;cvBtn.setAttribute('aria-label',d.cv);menuBtn.setAttribute('aria-label',d.menu);
+document.querySelectorAll('.cpy').forEach(b=>b.setAttribute('aria-label',d.cCopy+' — '+b.dataset.copy));toTop.setAttribute('aria-label',d.top);toTop.title=d.top;cvBtn.setAttribute('aria-label',d.cv);menuBtn.setAttribute('aria-label',d.menu);
 renderProject();
 tags.innerHTML=d.skills.map(s=>`<span class="tag">${s}</span>`).join('');
 certs.innerHTML=certHTML(d);
 tl.innerHTML=d.exp.map((x,i)=>`<article class="it${x.cur?' cur':''}"><h3>${x.t}${x.cur?`<span class="now">${d.now}</span>`:''}</h3><div class="co">${x.c}</div><span class="dt">${x.d}</span><div class="bd" id="bd${i}">${x.o?`<p class="ov">${x.o}</p>`:''}${x.g?x.g.map((g,j)=>`<h4>${j+1}. ${g.h}</h4><ul>${g.p.map(b=>`<li>${b}</li>`).join('')}</ul>`).join(''):`<ul>${x.b.map(b=>`<li>${b}</li>`).join('')}</ul>`}</div><button class="more" type="button" aria-expanded="false" aria-controls="bd${i}">${d.more}</button></article>`).join('');
-document.title=d.name+' — '+d.role;spy()}
+document.title=d.name+' — '+d.role;stagger();spy()}
 tl.addEventListener('click',e=>{const b=e.target.closest('.more');if(!b)return;
 const it=b.closest('.it'),o=it.classList.toggle('open');
 b.setAttribute('aria-expanded',o);b.textContent=o?D[L].less:D[L].more});
@@ -317,11 +329,11 @@ const m=document.querySelector('meta[name="theme-color"]');if(m)m.content=dk?'#f
 /* ---------- Project gallery ----------
    ضع رابط كل صورة مكان "اكتب اللينك" (رابط كامل https أو مسار ملف مثل images/team.jpg) */
 const GAL=[
-{src:'https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/1785344353747.jpeg',en:'Team With Prof: Moheb Elshrabasy',ar:'الفريق مع الأستاذ الدكتور: محب الشرباصي'},
-{src:'https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/1785344344999.jpeg',en:'The Team with the college dean and some professors',ar:'الفريق مع عميد الكلية وعدد من الأساتذة'},
-{src:'https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/1785344345018.jpeg',en:'The Egyptian newspaper (Al-Rai) publishes the graduation project',ar:'جريدة «الرأي» المصرية تنشر مشروع التخرج'},
-{src:'https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/1785344353815.jpeg',en:'The graduation project',ar:'مشروع التخرج'},
-{src:'https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/1785345129939.jpeg',en:'Machine tank with a board displaying the team names',ar:'خزان الماكينة مع لوحة تعرض أسماء الفريق'}];
+{src:'اكتب اللينك',en:'Team With Prof: Moheb Elshrabasy',ar:'الفريق مع الأستاذ الدكتور: محب الشرباصي'},
+{src:'اكتب اللينك',en:'The Team with the college dean and some professors',ar:'الفريق مع عميد الكلية وعدد من الأساتذة'},
+{src:'اكتب اللينك',en:'The Egyptian newspaper (Al-Rai) publishes the graduation project',ar:'جريدة «الرأي» المصرية تنشر مشروع التخرج'},
+{src:'اكتب اللينك',en:'The graduation project',ar:'مشروع التخرج'},
+{src:'اكتب اللينك',en:'Machine tank with a board displaying the team names',ar:'خزان الماكينة مع لوحة تعرض أسماء الفريق'}];
 const imgOK=s=>/^(https?:\/\/\S+|[\w\-./%]+\.(jpe?g|png|webp|avif|gif))(\?\S*)?$/i.test((s||'').trim());
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
@@ -358,7 +370,7 @@ function gShow(){document.querySelectorAll('#gStage .sl').forEach(s=>s.classList
 const th=[...document.querySelectorAll('#gThumbs .th')];th.forEach(t=>t.classList.toggle('on',+t.dataset.i===gi));
 const cur=th[gi];if(cur){const b=gThumbs.getBoundingClientRect(),r=cur.getBoundingClientRect();gThumbs.scrollBy({left:(r.left+r.width/2)-(b.left+b.width/2),behavior:'smooth'})}
 gNum.textContent=pad(gi+1)+' / '+pad(GAL.length);gCap.textContent=capOf(GAL[gi]);gCap.classList.remove('in');void gCap.offsetWidth;gCap.classList.add('in');
-if(lb.classList.contains('open'))lbRender();gSchedule()}
+if(lb.classList.contains('open')&&lbMode==='gal'){lbIdx=gi;lbRender()}gSchedule()}
 function gGo(n){gi=(n+GAL.length)%GAL.length;gShow()}
 function gSetPause(v){gPause=v;gSchedule(v)}
 function gSchedule(keepBar){clearTimeout(gT);const g=document.querySelector('.gal');if(!g)return;
@@ -371,26 +383,46 @@ document.addEventListener('visibilitychange',()=>gSchedule());
 /* click + swipe on the stage */
 let sx=null,sy=0;
 projBox.addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(!b)return;const a=b.dataset.g;
-if(a==='prev')gGo(gi-1);else if(a==='next')gGo(gi+1);else if(a==='go')gGo(+b.dataset.i);else if(a==='open')lbOpen()});
+if(a==='prev')gGo(gi-1);else if(a==='next')gGo(gi+1);else if(a==='go')gGo(+b.dataset.i);else if(a==='open')lbOpen('gal')});
 projBox.addEventListener('pointerdown',e=>{if(e.target.closest('.gbtn'))return;if(e.target.closest('#gStage')){sx=e.clientX;sy=e.clientY}});
 projBox.addEventListener('pointerup',e=>{if(sx===null)return;const dx=e.clientX-sx,dy=e.clientY-sy;sx=null;
-if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy))gGo(gi+(((dx<0)!==rtl())?1:-1));else if(Math.abs(dx)<8&&Math.abs(dy)<8)lbOpen()});
+if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy))gGo(gi+(((dx<0)!==rtl())?1:-1));else if(Math.abs(dx)<8&&Math.abs(dy)<8)lbOpen('gal')});
 projBox.addEventListener('pointercancel',()=>{sx=null});
 
-/* lightbox */
-function lbRender(){const g=GAL[gi];lbStage.innerHTML=imgOK(g.src)?`<img src="${esc(g.src)}" alt="${esc(capOf(g))}" draggable="false">`:`<div class="lbtile">${CAM}<b>${pad(gi+1)}</b></div>`;
-lbCap.textContent=capOf(g);lbNum.textContent=pad(gi+1)+' / '+pad(GAL.length)}
-function lbOpen(){lb.classList.add('open');lb.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';lbRender();gSchedule();lbX.focus()}
+/* lightbox (shared by project gallery + certificate previews) */
+let lbItems=[],lbIdx=0,lbMode='gal';
+function lbRender(){const it=lbItems[lbIdx];if(!it)return;
+lbStage.innerHTML=imgOK(it.src)?`<img src="${esc(it.src)}" alt="${esc(it.cap)}" draggable="false">`:`<div class="lbtile">${CAM}<b>${pad(lbIdx+1)}</b></div>`;
+lbCap.innerHTML=esc(it.cap)+(it.sub?`<small>${esc(it.sub)}</small>`:'');lbNum.textContent=pad(lbIdx+1)+' / '+pad(lbItems.length);
+if(it.link){lbLink.href=it.link;lbLink.textContent=it.lk==='vf'?D[L].vf+' \u2197':D[L].lbOrig;lbLink.hidden=false}else{lbLink.hidden=true}}
+function lbOpen(mode,idx){lbMode=mode||'gal';lbItems=lbMode==='gal'?GAL.map(g=>({src:g.src,cap:capOf(g)})):CERT_IMG;lbIdx=lbMode==='gal'?gi:(idx||0);
+lb.classList.add('open');lb.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';lbRender();gSchedule();lbX.focus()}
 function lbClose(){lb.classList.remove('open');lb.setAttribute('aria-hidden','true');document.body.style.overflow='';gSchedule()}
-lbX.onclick=lbClose;lbPrev.onclick=()=>gGo(gi-1);lbNext.onclick=()=>gGo(gi+1);
+function lbStep(n){if(!lbItems.length)return;lbIdx=(lbIdx+n+lbItems.length)%lbItems.length;if(lbMode==='gal')gGo(lbIdx);else lbRender()}
+lbX.onclick=lbClose;lbPrev.onclick=()=>lbStep(-1);lbNext.onclick=()=>lbStep(1);
 lb.addEventListener('click',e=>{if(e.target===lb||e.target===lbStage)lbClose()});
 let lx=null,ly=0;
 lbStage.addEventListener('pointerdown',e=>{lx=e.clientX;ly=e.clientY});
-lbStage.addEventListener('pointerup',e=>{if(lx===null)return;const dx=e.clientX-lx,dy=e.clientY-ly;lx=null;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy))gGo(gi+(((dx<0)!==rtl())?1:-1))});
+lbStage.addEventListener('pointerup',e=>{if(lx===null)return;const dx=e.clientX-lx,dy=e.clientY-ly;lx=null;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy))lbStep(((dx<0)!==rtl())?1:-1)});
 document.addEventListener('keydown',e=>{const o=lb.classList.contains('open'),f=document.activeElement&&document.activeElement.id==='gStage';
 if(e.key==='Escape'&&o){lbClose();return}
-if((e.key==='ArrowRight'||e.key==='ArrowLeft')&&(o||f)){e.preventDefault();gGo(gi+(((e.key==='ArrowRight')!==rtl())?1:-1))}
-if(e.key==='Enter'&&f){e.preventDefault();lbOpen()}});
+if((e.key==='ArrowRight'||e.key==='ArrowLeft')&&(o||f)){e.preventDefault();const s=((e.key==='ArrowRight')!==rtl())?1:-1;if(o)lbStep(s);else gGo(gi+s)}
+if(e.key==='Enter'&&f){e.preventDefault();lbOpen('gal')}});
+/* certificate previews */
+certs.addEventListener('click',e=>{if(e.target.closest('a'))return;const c=e.target.closest('.cc.pv');if(c)lbOpen('cert',+c.dataset.ck)});
+certs.addEventListener('keydown',e=>{if(e.target.closest('a'))return;const c=e.target.closest('.cc.pv');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();lbOpen('cert',+c.dataset.ck)}});
+
+
+
+/* ---------- Calm staggered reveal ---------- */
+function stagger(){['#tl>.it','.cg>.cc','.tools>.tool','.sk-grid>.lv','.ct>*','.pj-grid li','.tags>.tag'].forEach(sel=>document.querySelectorAll(sel).forEach((el,i)=>{el.classList.add('stg');el.style.setProperty('--i',i%8)}))}
+
+/* ---------- Toast, copy buttons, share ---------- */
+const toastEl=document.getElementById('toast');let toastT=null;
+function toast(msg){toastEl.textContent=msg;toastEl.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>toastEl.classList.remove('show'),1900)}
+async function copyText(t){try{await navigator.clipboard.writeText(t);return true}catch(err){try{const a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.cssText='position:fixed;left:-9999px;top:0';document.body.appendChild(a);a.select();const ok=document.execCommand('copy');a.remove();return ok}catch(e2){return false}}}
+document.addEventListener('click',async e=>{const b=e.target.closest('.cpy');if(!b)return;e.preventDefault();if(await copyText(b.dataset.copy))toast(D[L].copied)});
+qrSh.onclick=async()=>{const d=D[L];if(navigator.share){try{await navigator.share({title:document.title,text:d.shareText,url:pageUrl()})}catch(err){}}else if(await copyText(pageUrl())){toast(d.copied)}};
 
 /* ---------- Dropdown menu (top-left) ---------- */
 function setMenu(o){menuWrap.classList.toggle('open',o);menuBtn.setAttribute('aria-expanded',o)}
@@ -422,7 +454,7 @@ x.fillStyle='#0a1226';x.font='700 46px "Cormorant Garamond",Georgia,serif';x.fil
 x.fillStyle='#8c6a1c';x.fillRect(300,758,120,3);
 x.font='600 20px Montserrat,Arial,sans-serif';x.fillText('LEADPREP QA TECHNICIAN',360,805);
 const a=document.createElement('a');a.href=c.toDataURL('image/png');a.download='Moataz-Shabara-QR.png';document.body.appendChild(a);a.click();a.remove();tmp.remove()}catch(err){console.error(err)}};
-qrCp.onclick=async()=>{try{await navigator.clipboard.writeText(pageUrl());qrCp.textContent=D[L].qrOk;setTimeout(()=>{qrCp.textContent=D[L].qrC},1800)}catch(err){console.error(err)}};
+qrCp.onclick=async()=>{if(await copyText(pageUrl())){qrCp.textContent=D[L].qrOk;toast(D[L].copied);setTimeout(()=>{qrCp.textContent=D[L].qrC},1800)}};
 draw();yr.textContent=new Date().getFullYear();
 /* Auto years of experience: counts full years since Feb 2020 (month index 1). Updates itself every year. */
 const CAREER_START=new Date(2020,1,1);
@@ -433,6 +465,6 @@ yrs.dataset.c=calcYears();
 certn.dataset.c=CC.reduce((a,t)=>a+t.length,0);
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
 e.target.querySelectorAll('[data-c]').forEach(c=>{const to=+c.dataset.c,s=c.dataset.s,t0=performance.now();
-(function k(t){const p=Math.min((t-t0)/1500,1);c.textContent=Math.round(to*(1-Math.pow(1-p,3))).toLocaleString('en')+(p===1?s:'');if(p<1)requestAnimationFrame(k)})(t0)});
+(function k(t){const p=Math.min((t-t0)/1900,1),e=p===1?1:1-Math.pow(2,-10*p);c.textContent=Math.round(to*e).toLocaleString('en')+(s||'');if(p<1)requestAnimationFrame(k)})(t0)});
 io.unobserve(e.target)}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(e=>io.observe(e));
