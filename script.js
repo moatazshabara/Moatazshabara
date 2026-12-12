@@ -264,8 +264,8 @@ b:["Perform 100% visual inspection of automotive terminals to ensure compliance 
 const CC=[[
 ["ISO 9001:2015 Internal Auditor","Summer Training & Jobs","Jul 2026","https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/Iso 9001_2015 Internal Auditor Training _ Iso Quality Management Course.jpeg"],
 ["Food Safety System & ISO 22000 Standard","Mansoura University","Sep 2017","https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/Food Safety System & ISO 22000 Standard.jpeg"],
-["Six Sigma: Black Belt","PMI","Nov 2026","https://www.linkedin.com/learning/certificates/ba12c17418f2645a16a40a5a76bed464d32265aaec4a756e44f74338cf72dbe6","اكتب اللينك"],
-["Organization Planning and Development for the 6σ Black Belt","Kennesaw State University","Aug 2026","https://www.coursera.org/account/accomplishments/records/0FPVFPBJL1YN","اكتب اللينك"],
+["Six Sigma: Black Belt","PMI","Nov 2026","https://www.linkedin.com/learning/certificates/ba12c17418f2645a16a40a5a76bed464d32265aaec4a756e44f74338cf72dbe6","https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/6 sigma Black Belt 1.webp","https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/6 sigma Black Belt 2.webp"],
+["Organization Planning and Development for the 6σ Black Belt","Kennesaw State University","Aug 2026","https://www.coursera.org/account/accomplishments/records/0FPVFPBJL1YN","https://raw.githubusercontent.com/moatazshabara/Moatazshabara/main/Organization%20Planning%20and%20Development%20for%20the%206%20%CF%83%20Black%20Belt.webp"],
 ["Six Sigma: Green Belt","PMI","Oct 2026","https://www.linkedin.com/learning/certificates/01547eee97e79c044ea7ac7ee5b44b9d82efd682262837b9eea77f1e024b73d7","اكتب اللينك"],
 ["Basics of Lean Six Sigma: Green Belt","Alison","Jul 2026","https://alison.com/verify/6af8e46098","اكتب اللينك"],
 ["Lean Six Sigma: Green Belt Fundamentals","Alison","Jul 2026","https://alison.com/verify/79e163e07f","اكتب اللينك"],
