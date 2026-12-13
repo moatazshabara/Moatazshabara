@@ -433,7 +433,7 @@ function stagger(){['#tl>.it','.cg>.cc','.tools>.tool','.sk-grid>.lv','.ct>*','.
    goatcounter : اسم حسابك فقط، مثال: moataz  (يعني moataz.goatcounter.com)
    cloudflare  : الـ token اللي بيديهولك Cloudflare Web Analytics
    plausible   : دومين موقعك، مثال: eng-moatazshabara.runasp.net            */
-const ANALYTICS={goatcounter:'اكتب اللينك',cloudflare:'اكتب اللينك',plausible:'اكتب اللينك'};
+const ANALYTICS={goatcounter:'moatazshabara',cloudflare:'اكتب اللينك',plausible:'اكتب اللينك'};
 const anOK=s=>/^[A-Za-z0-9][A-Za-z0-9._-]{2,}$/.test((s||'').trim());
 (function loadAnalytics(){
 if(/^(localhost|127\.|0\.0\.0\.0)/.test(location.hostname)||location.protocol==='file:')return;
